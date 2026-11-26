@@ -8,6 +8,8 @@
 [![Version](https://img.shields.io/badge/Version-4.1.1-f0db4f?style=for-the-badge)](https://github.com/ItsReepze/fngg-locker-importer/releases)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/A1V5217ABV)
+
 No downloads. No .exe files. No password sharing. Runs entirely in your browser.
 
 
